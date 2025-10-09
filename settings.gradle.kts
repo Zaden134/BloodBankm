@@ -19,6 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BloodBank"
+rootProject.name = "BloodBank_DonationSchedule"
 include(":app")
- 
